@@ -16,7 +16,7 @@ Constraints: no forms, no third-party trackers, factual copy, private repos desc
 
 THESIS: The page is the agency's git log of AI work: every project is a dated commit, newest first, its diff listing what the AI does and where a human takes over. It refuses the agency default of a hero over a grid of service cards.
 
-OWN-WORLD: The site's Dracula world: #1d1e26 to #282a36 grounds, foreground #f8f8f2, pink #ff79c6 for actions, green #50fa7b for added lines and the free program, orange #ffb86c for human checkpoints, cyan #8be9fd for dates, yellow #f1fa8c for hashes. Fira Code only for code, hashes, dates and diff lines. Headings in the site's heavy sans. A vertical commit graph rail with node dots is the one structural motif.
+OWN-WORLD: The site's Dracula world: the site-wide gray-900 ground with #282a36 bands, foreground #f8f8f2, pink #ff79c6 for actions, green #50fa7b for added lines and the free program, orange #ffb86c for human checkpoints, cyan #8be9fd for dates, yellow #f1fa8c for hashes; type badges stay neutral. Fira Code only for hashes, dates and the +/! marks; plain-language headings for non-technical readers. Headings in the site's heavy sans. A vertical commit graph rail with node dots is the one structural motif.
 
 STORY: Visitors see what was shipped and how it is controlled, then what TFA sells, then the free awareness offer, kept separate, then how to reach Vassili.
 

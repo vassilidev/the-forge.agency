@@ -9,11 +9,11 @@
     $github = 'https://github.com/vassilidev';
 
     $types = [
-        'client'       => ['label' => 'Client', 'color' => '#ff79c6'],
-        'contribution' => ['label' => 'Contribution', 'color' => '#ffb86c'],
-        'produit'      => ['label' => 'Produit TFA', 'color' => '#bd93f9'],
-        'oss'          => ['label' => 'Open source', 'color' => '#8be9fd'],
-        'prototype'    => ['label' => 'Prototype', 'color' => '#f1fa8c'],
+        'client'       => 'Client',
+        'contribution' => 'Contribution',
+        'produit'      => 'Produit TFA',
+        'oss'          => 'Open source',
+        'prototype'    => 'Prototype',
     ];
 
     // Ordered by each repository's latest commit, newest first, like `git log`.
@@ -195,17 +195,27 @@
 
 @push('styles')
     <style>
-        .commit-node { background: var(--node); border: 2px solid var(--node); }
+        .commit-node { background: #ff79c6; border: 2px solid #ff79c6; }
         @supports (animation-timeline: view()) {
             @media (prefers-reduced-motion: no-preference) {
+                .commit-rail-fill {
+                    transform-origin: top;
+                    animation: commit-rail-fill linear both;
+                    animation-timeline: view();
+                    animation-range: cover 0% cover 100%;
+                }
+                @keyframes commit-rail-fill {
+                    from { transform: scaleY(0); }
+                    to { transform: scaleY(1); }
+                }
                 .commit-node {
                     animation: commit-node-on linear both;
                     animation-timeline: view();
                     animation-range: entry 0% entry 80%;
                 }
                 @keyframes commit-node-on {
-                    from { background: #1d1e26; transform: scale(.6); }
-                    to { background: var(--node); transform: scale(1); }
+                    from { background: #111827; transform: scale(.6); }
+                    to { background: #ff79c6; transform: scale(1); }
                 }
             }
         }
@@ -213,7 +223,7 @@
 @endpush
 
 @section('content')
-    <main class="bg-[#1d1e26] text-[#f8f8f2]">
+    <main class="bg-gray-900 text-[#f8f8f2]">
         <section class="container mx-auto max-w-7xl px-4 pt-12 pb-20 lg:pt-20 lg:grid lg:grid-cols-[23rem_minmax(0,1fr)] xl:grid-cols-[27rem_minmax(0,1fr)] lg:gap-16 xl:gap-24">
             <div class="lg:sticky lg:top-28 lg:self-start">
                 <h1 class="text-4xl sm:text-5xl xl:text-[3.5rem] font-extrabold leading-[1.05] tracking-tight text-balance">
@@ -222,14 +232,14 @@
                 <p class="mt-6 text-lg leading-relaxed text-gray-300">
                     Je suis Vassili Joffroy, fondateur de TFA The Forge Agency. Pour chaque projet, voici ce que fait l'IA et où un humain garde la main.
                 </p>
-                <div class="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
+                <div class="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3">
                     <a id="cta-rdv" href="{{ $calendly }}" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#ff79c6] px-6 py-3 font-bold text-[#1e1f29] transition hover:bg-[#ff92d0]">
+                       class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#ff79c6] px-6 py-3 font-bold text-[#1e1f29] transition hover:bg-[#ff92d0]">
                         <x-far-calendar class="h-4 w-4" aria-hidden="true"/>
                         Réserver 30 minutes
                     </a>
                     <a href="#sensibilisation"
-                       class="inline-flex items-center justify-center rounded-lg border-2 border-[#50fa7b] px-6 py-3 font-bold text-[#50fa7b] transition hover:bg-[#50fa7b] hover:text-[#1e1f29]">
+                       class="inline-flex items-center justify-center whitespace-nowrap rounded-lg border-2 border-[#50fa7b] px-6 py-3 font-bold text-[#50fa7b] transition hover:bg-[#50fa7b] hover:text-[#1e1f29]">
                         Sensibilisation gratuite
                     </a>
                 </div>
@@ -245,9 +255,11 @@
             </div>
 
             <div class="mt-14 lg:mt-0">
-                <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-[#44475a] pb-4">
-                    <p class="font-fira text-sm text-gray-400"><span class="text-[#50fa7b]">~/tfa</span> $ git log --ia</p>
-                    <p class="text-sm text-gray-400">
+                <div class="border-b border-[#44475a] pb-4">
+                    <h2 class="text-2xl font-bold">Nos projets IA, du plus récent au plus ancien</h2>
+                    <p class="mt-2 text-sm text-gray-400">
+                        Date de la dernière mise à jour du code
+                        <span class="mx-2 text-[#44475a]">|</span>
                         <span class="font-fira font-bold text-[#50fa7b]">+</span> ce que fait l'IA
                         <span class="mx-2 text-[#44475a]">|</span>
                         <span class="font-fira font-bold text-[#ffb86c]">!</span> où un humain garde la main
@@ -256,13 +268,13 @@
 
                 <ol class="relative mt-8">
                     <span class="absolute left-[7px] top-2 bottom-2 w-0.5 bg-[#44475a]" aria-hidden="true"></span>
+                    <span class="commit-rail-fill absolute left-[7px] top-2 bottom-2 w-0.5 bg-[#ff79c6]" aria-hidden="true"></span>
                     @foreach($commits as $c)
-                        @php($t = $types[$c['type']])
                         <li class="relative pl-10 pb-12 last:pb-0">
-                            <span class="commit-node absolute left-0 top-1.5 h-4 w-4 rounded-full ring-4 ring-[#1d1e26]" style="--node: {{ $t['color'] }}" aria-hidden="true"></span>
+                            <span class="commit-node absolute left-0 top-1.5 h-4 w-4 rounded-full ring-4 ring-gray-900" aria-hidden="true"></span>
                             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                                 <span class="font-fira text-sm text-[#f1fa8c]">{{ $c['hash'] }}</span>
-                                <h2 class="text-2xl font-bold leading-snug">
+                                <h3 class="text-2xl font-bold leading-snug">
                                     @isset($c['url'])
                                         <a href="{{ $c['url'] }}" target="_blank" rel="noopener noreferrer" class="group inline-flex items-baseline gap-2 hover:text-[#ff79c6]">
                                             {{ $c['name'] }}
@@ -271,17 +283,20 @@
                                     @else
                                         {{ $c['name'] }}
                                     @endisset
-                                </h2>
-                                <span class="rounded px-1.5 py-0.5 text-xs font-bold text-[#1e1f29]" style="background: {{ $t['color'] }}">{{ $t['label'] }}</span>
-                                <span class="font-fira text-sm text-[#8be9fd] sm:ml-auto">{{ $c['date'] }}</span>
+                                </h3>
+                                <span class="rounded border border-[#6272a4] px-1.5 py-0.5 text-xs font-semibold text-gray-200">{{ $types[$c['type']] }}</span>
+                                <span class="font-fira text-sm text-[#8be9fd] sm:ml-auto"><span class="sr-only">Mis à jour le </span>{{ $c['date'] }}</span>
                             </div>
                             <p class="mt-1 text-lg font-semibold text-gray-200 text-balance">{{ $c['title'] }}</p>
                             <p class="mt-3 max-w-[65ch] leading-relaxed text-gray-300">{{ $c['body'] }}</p>
 
                             @if($c['lines'])
-                                <div class="mt-4 max-w-[72ch] overflow-hidden rounded-lg bg-[#282a36]">
-                                    <p class="border-b border-[#343746] px-4 py-2 font-fira text-xs text-[#bd93f9]">@@ {{ $c['with'] }} @@</p>
-                                    <ul class="space-y-2 px-4 py-3 text-[0.95rem] leading-relaxed">
+                                <details class="group/d mt-4 max-w-[72ch] overflow-hidden rounded-lg bg-[#282a36]" @if($c['type'] === 'client') open @endif>
+                                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-2.5 text-sm [&::-webkit-details-marker]:hidden">
+                                        <span><span class="font-semibold text-gray-100">Ce que fait l'IA</span> <span class="text-gray-400">· {{ $c['with'] }}</span></span>
+                                        <x-fas-chevron-down class="h-3 w-3 shrink-0 text-gray-400 transition-transform group-open/d:rotate-180" aria-hidden="true"/>
+                                    </summary>
+                                    <ul class="space-y-2 border-t border-[#343746] px-4 py-3 text-[0.95rem] leading-relaxed">
                                         @foreach($c['lines'] as [$mark, $text])
                                             <li class="grid grid-cols-[1.25rem_1fr]">
                                                 <span class="font-fira font-bold {{ $mark === '+' ? 'text-[#50fa7b]' : 'text-[#ffb86c]' }}" aria-hidden="true">{{ $mark }}</span>
@@ -289,9 +304,9 @@
                                             </li>
                                         @endforeach
                                     </ul>
-                                </div>
+                                </details>
                             @else
-                                <p class="mt-3 font-fira text-xs text-[#bd93f9]">@@ {{ $c['with'] }} @@</p>
+                                <p class="mt-3 text-sm text-gray-400">Outils d'IA : {{ $c['with'] }}</p>
                             @endif
                         </li>
                     @endforeach
