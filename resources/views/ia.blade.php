@@ -5,6 +5,7 @@
 
 @php
     $calendly = 'https://calendly.com/vassili-joffroy/30min';
+    $calendlyFree = 'https://calendly.com/vassili-joffroy/entretien-ia-gratuit-30-min';
     $whatsapp = 'https://wa.me/33760487334';
     $github = 'https://github.com/vassilidev';
 
@@ -403,7 +404,7 @@
                     <p class="max-w-2xl leading-relaxed text-gray-300">
                         Objectif : au moins une action de sensibilisation par mois. Cette démarche s'inscrit dans ma candidature au réseau des Ambassadeurs IA du plan national Osez l'IA.
                     </p>
-                    <a href="{{ $calendly }}" target="_blank" rel="noopener noreferrer"
+                    <a href="{{ $calendlyFree }}" target="_blank" rel="noopener noreferrer"
                        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#50fa7b] px-6 py-3 font-bold text-[#1e1f29] transition hover:bg-[#7bfb9a]">
                         <x-far-calendar class="h-4 w-4" aria-hidden="true"/>
                         Demander un entretien gratuit
