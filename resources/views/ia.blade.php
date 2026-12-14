@@ -293,7 +293,7 @@
                             @if($c['lines'])
                                 <details class="group/d mt-4 max-w-[72ch] overflow-hidden rounded-lg bg-[#282a36]" @if($c['type'] === 'client') open @endif>
                                     <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-2.5 text-sm [&::-webkit-details-marker]:hidden">
-                                        <span><span class="font-semibold text-gray-100">Ce que fait l'IA</span> <span class="text-gray-400">· {{ $c['with'] }}</span></span>
+                                        <span><span class="font-semibold text-gray-100">{{ collect($c['lines'])->contains(fn ($l) => $l[0] === '!') ? "Ce que fait l'IA, où un humain garde la main" : "Ce que fait l'IA" }}</span> <span class="text-gray-400">· {{ $c['with'] }}</span></span>
                                         <x-fas-chevron-down class="h-3 w-3 shrink-0 text-gray-400 transition-transform group-open/d:rotate-180" aria-hidden="true"/>
                                     </summary>
                                     <ul class="space-y-2 border-t border-[#343746] px-4 py-3 text-[0.95rem] leading-relaxed">
