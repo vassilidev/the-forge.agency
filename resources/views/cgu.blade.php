@@ -13,7 +13,7 @@
                 <ul class="list-disc list-inside mt-2 space-y-1">
                     <li><strong>Raison sociale</strong> : TFA THE FORGE AGENCY SAS</li>
                     <li><strong>Capital social</strong> : 1 000 €</li>
-                    <li><strong>Siège social</strong> : 1 Rue de Stockholm, 75008 Paris</li>
+                    <li><strong>Siège social</strong> : 200 rue de la Croix Nivert, 75015 Paris</li>
                     <li><strong>SIREN</strong> : 984 379 503 – <strong>SIRET (siège)</strong> : 984 379 503 00019</li>
                     <li><strong>Numéro de TVA intracom.</strong> : FR02 984 379 503</li>
                     <li><strong>Forme juridique</strong> : SAS</li>
@@ -62,21 +62,21 @@
             <div>
                 <h2 class="text-2xl font-semibold">7. Gestion des données personnelles</h2>
                 <p class="mt-2">
-                    Aucune donnée à caractère personnel n’est collectée automatiquement lors de la simple navigation sur le Site. Pour toute demande de contact ou formulaire volontaire, seules les données strictement nécessaires seront collectées, stockées et traitées conformément au RGPD.
+                    Aucune donnée à caractère personnel n’est collectée automatiquement lors de la simple navigation sur le Site. Le Site ne comporte aucun formulaire. Les prises de contact passent par Calendly ou WhatsApp, services tiers soumis à leurs propres politiques de confidentialité ; seules les données strictement nécessaires à l’échange sont conservées, conformément au RGPD.
                 </p>
                 <p class="mt-2">
                     Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation et de portabilité de vos données en adressant votre demande à :
                 </p>
                 <ul class="list-disc list-inside mt-2 space-y-1">
                     <li>par email : <a href="mailto:vassili@the-forge.agency" class="text-[#ff79c6] hover:underline">vassili@the-forge.agency</a></li>
-                    <li>par courrier : THE FORGE AGENCY – 1 Rue de Stockholm – 75008 Paris</li>
+                    <li>par courrier : THE FORGE AGENCY – 200 rue de la Croix Nivert – 75015 Paris</li>
                 </ul>
             </div>
 
             <div>
                 <h2 class="text-2xl font-semibold">8. Cookies et traceurs</h2>
                 <p class="mt-2">
-                    Le Site utilise des cookies et traceurs à des fins de mesure d’audience. Vous pouvez configurer votre navigateur pour refuser ces cookies ou être informé de leur dépôt.
+                    Le Site ne dépose aucun cookie de mesure d’audience ni de traceur publicitaire.
                 </p>
             </div>
 
@@ -123,7 +123,7 @@
                 </ul>
             </div>
 
-            <p class="mt-12 text-gray-500 italic">Dernière mise à jour : 19 juin 2025</p>
+            <p class="mt-12 text-gray-500 italic">Dernière mise à jour : 14 décembre 2026</p>
         </section>
     </main>
 @endsection

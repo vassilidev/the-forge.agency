@@ -8,13 +8,21 @@
 
     <div class="relative container mx-auto max-w-2xl text-center">
         <h2 class="text-4xl font-bold text-white mb-4">Rencontrons-nous !</h2>
-        <p class="text-[#f8f8f2] text-lg mb-8">Discutons de votre projet lors d'un appel de 30 minutes, sans engagement.</p>
+        <p class="text-white text-lg mb-8">Réservez un appel de 30 minutes sans engagement, ou écrivez-nous directement sur WhatsApp.</p>
 
-        <a href="https://calendly.com/vassili-joffroy/30min"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="inline-block bg-white text-[#ff79c6] font-bold text-lg rounded-full px-10 py-4 hover:bg-white/90 hover:scale-105 transition-all duration-300 shadow-lg">
-            Réserver un créneau
-        </a>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://calendly.com/vassili-joffroy/30min"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block bg-white text-[#282a36] font-bold text-lg rounded-full px-10 py-4 hover:bg-white/90 hover:scale-105 transition-all duration-300 shadow-lg">
+                Réserver un créneau
+            </a>
+            <a href="https://wa.me/33760487334"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block bg-[#282a36] text-white font-bold text-lg rounded-full px-10 py-4 hover:bg-[#1e1f29] hover:scale-105 transition-all duration-300 shadow-lg">
+                WhatsApp
+            </a>
+        </div>
     </div>
 </section>

@@ -5,11 +5,11 @@
     <meta charset="utf-8">
 
     <!-- Title -->
-    <title>TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales</title>
+    <title>@yield('title', 'TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales')</title>
 
     <!-- Meta Description -->
     <meta name="description"
-          content="TFA - The Forge Agency accompagne startups, TPE et grandes entreprises dans la transformation digitale. Développement Laravel, sites vitrines, SaaS, scraping : transformez vos idées en outils sur mesure avec nos experts."/>
+          content="@yield('description', "TFA - The Forge Agency accompagne startups, TPE et grandes entreprises dans la transformation digitale. Développement Laravel, sites vitrines, SaaS, scraping : transformez vos idées en outils sur mesure avec nos experts.")"/>
 
     <!-- Viewport for Responsive Design -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,20 +20,20 @@
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph Meta Tags (For Social Sharing) -->
-    <meta property="og:title" content="TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales"/>
+    <meta property="og:title" content="@yield('title', 'TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales')"/>
     <meta property="og:description"
-          content="Transformez vos idées en outils numériques puissants avec TFA - The Forge Agency. Spécialistes en Laravel, SaaS, et scraping, nous réalisons vos projets avec passion et expertise."/>
+          content="@yield('description', "Transformez vos idées en outils numériques puissants avec TFA - The Forge Agency. Spécialistes en Laravel, SaaS, et scraping, nous réalisons vos projets avec passion et expertise.")"/>
     <meta property="og:image" content="{{ asset('banner.jpeg') }}"/>
-    <meta property="og:url" content="{{ url('/') }}"/>
+    <meta property="og:url" content="{{ url()->current() }}"/>
     <meta property="og:type" content="website"/>
     <meta property="og:image:alt" content="The Forge Agency - bannière"/>
 
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales"/>
+    <meta name="twitter:title" content="@yield('title', 'TFA - The Forge Agency | Experts en Développement Web & Solutions Digitales')"/>
     <meta name="twitter:description"
-          content="Transformez vos idées en outils numériques puissants avec TFA - The Forge Agency. Spécialistes en Laravel, SaaS, et scraping, nous réalisons vos projets avec passion et expertise."/>
+          content="@yield('description', "Transformez vos idées en outils numériques puissants avec TFA - The Forge Agency. Spécialistes en Laravel, SaaS, et scraping, nous réalisons vos projets avec passion et expertise.")"/>
     <meta name="twitter:image" content="{{ asset('banner.jpeg') }}"/>
 
     <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
@@ -50,29 +50,14 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "The Forge Agency",
-  "url": "http://the-forge.agency.test",
-  "logo": "http://the-forge.agency.test/logo.svg",
+  "url": "{{ url('/') }}",
+  "logo": "{{ asset('logo.svg') }}",
   "sameAs": [
-    "https://www.linkedin.com/company/tfa-the-forge-agency/",
+    "https://www.linkedin.com/company/tfa-the-forge-agency/"
   ]
 }
 
     </script>
-    @production
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-87YYVT0698"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-
-            function gtag() {
-                dataLayer.push(arguments);
-            }
-
-            gtag('js', new Date());
-
-            gtag('config', 'G-87YYVT0698');
-        </script>
-    @endproduction
 
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
 

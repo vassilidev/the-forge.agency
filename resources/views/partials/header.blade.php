@@ -36,14 +36,15 @@
 
         <!-- Desktop Nav & CTA -->
         <nav class="hidden md:flex items-center space-x-6">
-            <a href="#services" class="text-white hover:text-pink-300 transition-colors">Services</a>
-            <a href="#why-tfa" class="text-white hover:text-pink-300 transition-colors">Pourquoi TFA&nbsp;?</a>
-            <a href="#technos" class="text-white hover:text-pink-300 transition-colors">Technologies</a>
+            <a href="{{ route('home') }}#services" class="text-white hover:text-pink-300 transition-colors">Services</a>
+            <a href="{{ route('home') }}#why-tfa" class="text-white hover:text-pink-300 transition-colors">Pourquoi TFA&nbsp;?</a>
+            <a href="{{ route('home') }}#technos" class="text-white hover:text-pink-300 transition-colors">Technologies</a>
+            <a href="{{ route('ia') }}" class="text-white hover:text-pink-300 transition-colors">IA</a>
             <a
                     href="https://calendly.com/vassili-joffroy/30min"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="btn-contact bg-pink-400 text-white font-extrabold rounded transition-all duration-300"
+                    class="btn-contact bg-[#ff79c6] text-[#1e1f29] font-extrabold rounded transition-all duration-300"
                     :class="scrolled ? 'px-4 py-2 text-sm' : 'px-6 py-3 text-base hover:scale-105'"
             >
                 Prendre RDV
@@ -77,10 +78,11 @@
             class="md:hidden bg-gray-900 bg-opacity-95 backdrop-blur-sm shadow-inner"
     >
         <div class="px-4 py-4 space-y-2">
-            <a href="#services" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Services</a>
-            <a href="#why-tfa" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Pourquoi TFA&nbsp;?</a>
-            <a href="#technos" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Technologies</a>
-            <a href="https://calendly.com/vassili-joffroy/30min" target="_blank" rel="noopener noreferrer" class="block btn-contact bg-pink-400 text-white font-extrabold text-center rounded-lg px-4 py-2 hover:bg-pink-500 transition">Prendre RDV</a>
+            <a href="{{ route('home') }}#services" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Services</a>
+            <a href="{{ route('home') }}#why-tfa" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Pourquoi TFA&nbsp;?</a>
+            <a href="{{ route('home') }}#technos" class="block text-white px-2 py-2 rounded hover:bg-gray-800">Technologies</a>
+            <a href="{{ route('ia') }}" class="block text-white px-2 py-2 rounded hover:bg-gray-800">IA</a>
+            <a href="https://calendly.com/vassili-joffroy/30min" target="_blank" rel="noopener noreferrer" class="block btn-contact bg-[#ff79c6] text-[#1e1f29] font-extrabold text-center rounded-lg px-4 py-2 transition">Prendre RDV</a>
         </div>
     </nav>
 </header>

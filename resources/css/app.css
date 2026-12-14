@@ -5,3 +5,18 @@
 html {
     scroll-behavior: smooth;
 }
+
+::selection {
+    background: #ff79c6;
+    color: #1e1f29;
+}
+
+:focus-visible {
+    outline: 2px solid #ff79c6;
+    outline-offset: 3px;
+}
+
+html {
+    caret-color: #ff79c6;
+    scrollbar-color: #44475a #1d1e26;
+}
