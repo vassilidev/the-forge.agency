@@ -175,12 +175,13 @@
         ['title' => 'Construire une plateforme sur mesure', 'desc' => "De la conception à la mise en production, puis la maintenance. Comme pour Taxcut, le CDG66 ou la CFDT."],
         ['title' => 'Reprendre et faire évoluer un existant', 'desc' => "Maintenance, correction de bugs et évolutions, y compris sur des applications anciennes : l'IA nous aide à comprendre le code plus vite."],
         ['title' => 'Cadrer un projet IA', 'desc' => "Quel usage, quelles données, quels risques (RGPD, règlement européen sur l'IA), quel budget, quel modèle."],
-        ['title' => 'Former vos équipes', 'desc' => "Cours sur l'IA à Station F, sessions à la demande pour vos équipes, sur vos propres outils."],
+        ['title' => 'Former vos équipes', 'desc' => "Des sessions à la demande pour vos équipes, sur vos propres outils et vos propres cas d'usage."],
     ];
 
     $formats = [
-        ['title' => 'Un entretien individuel', 'desc' => "30 minutes avec un dirigeant pour faire le point sur l'IA dans son entreprise et l'orienter vers les bons interlocuteurs."],
-        ['title' => 'Des ateliers et interventions', 'desc' => "Pour les clubs d'entreprises, réseaux, fédérations et collectivités, en présentiel ou en ligne."],
+        ['title' => 'Des cours gratuits', 'desc' => "Des cours et des interventions sur l'IA à Station F, au Wagon et à l'Escalator, pour les startups et les personnes en formation."],
+        ['title' => 'Un entretien individuel', 'desc' => "30 minutes avec un dirigeant, une association ou une startup pour faire le point sur l'IA et l'orienter vers les bons interlocuteurs."],
+        ['title' => 'Des ateliers et interventions', 'desc' => "Pour les incubateurs, associations, clubs d'entreprises, réseaux, fédérations et collectivités, en présentiel ou en ligne."],
         ['title' => "Des retours d'expérience", 'desc' => 'Des contenus publiés en ligne à partir de projets réels : ce qui marche, ce qui coince, ce que ça coûte.'],
     ];
 
@@ -366,7 +367,7 @@
                             Sensibiliser les TPE et PME à l'IA, <span class="text-[#50fa7b]">gratuitement</span>
                         </h2>
                         <p class="mt-5 leading-relaxed text-gray-300">
-                            En dehors des prestations de TFA, je donne de mon temps aux dirigeants de TPE et de PME qui veulent y voir clair : par où commencer, quels risques anticiper (données, RGPD, règlement européen sur l'IA, dépendance à un fournisseur) et quels coûts prévoir.
+                            En dehors des prestations de TFA, je donne de mon temps aux dirigeants de TPE et de PME, aux associations et aux incubateurs qui veulent y voir clair : par où commencer, quels risques anticiper (données, RGPD, règlement européen sur l'IA, dépendance à un fournisseur) et quels coûts prévoir.
                         </p>
                         <p class="mt-4 leading-relaxed text-gray-300">
                             Ces échanges sont gratuits et sans contenu commercial. Les demandes reçues dans ce cadre ne sont jamais traitées comme des prospects, et je présente plusieurs solutions plutôt que les nôtres.
